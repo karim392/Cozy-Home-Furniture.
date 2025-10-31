@@ -1,0 +1,3 @@
+Flask==3.1.2
+#RUN  apt install Flask==3.1.2
+#RUN  apt pip install Flask
